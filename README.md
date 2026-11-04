@@ -8,7 +8,7 @@ Karachi, Pakistan. Open to full time roles, onsite or remote, and to freelance w
 
 [**View Portfolio**](https://saad-saleem-three.vercel.app/) &nbsp;|&nbsp;
 [**Download CV**](https://saad-saleem-three.vercel.app/Saad-Saleem-CV.pdf) &nbsp;|&nbsp;
-[**LinkedIn**](https://www.linkedin.com/in/saad-saleem-2071392a3/)
+[**LinkedIn**](https://www.linkedin.com/in/saad-saleem-dev000/)
 
 <br>
 

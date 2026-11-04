@@ -5,7 +5,7 @@ export const profile = {
   role: "Shopify Developer",
   availability: "Available for remote, on-site & freelance work",
   email: "saadsaleem835@gmail.com",
-  linkedin: "https://www.linkedin.com/in/saad-saleem-2071392a3/",
+  linkedin: "https://www.linkedin.com/in/saad-saleem-dev000/",
   cv: "/Saad-Saleem-CV.pdf",
 };
 
