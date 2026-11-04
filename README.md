@@ -8,8 +8,7 @@ Karachi, Pakistan. Open to full time roles, onsite or remote, and to freelance w
 
 [**View Portfolio**](https://saad-saleem-three.vercel.app/) &nbsp;|&nbsp;
 [**Download CV**](https://saad-saleem-three.vercel.app/Saad-Saleem-CV.pdf) &nbsp;|&nbsp;
-[**LinkedIn**](https://www.linkedin.com/in/saad-saleem-2071392a3/) &nbsp;|&nbsp;
-[**Email**](mailto:saadsaleem835@gmail.com)
+[**LinkedIn**](https://www.linkedin.com/in/saad-saleem-2071392a3/)
 
 <br>
 
@@ -19,7 +18,7 @@ Karachi, Pakistan. Open to full time roles, onsite or remote, and to freelance w
 
 ## About
 
-This is the source code of my portfolio. It shows the Shopify stores I have worked on, real order screenshots with customer names hidden, my skills, my work history and my CV.
+My portfolio shows the Shopify stores I have worked on, real order screenshots with customer names hidden, my skills, my work history and my CV.
 
 ## Stores I have worked on
 
@@ -39,36 +38,3 @@ This is the source code of my portfolio. It shows the Shopify stores I have work
 - React and TypeScript
 - Plain CSS
 - Hosted on [Vercel](https://vercel.com)
-
-## Project structure
-
-```text
-app/          Page layout, homepage and styles
-components/   Image viewer and contact pop-up
-lib/          All website text, in content.ts
-public/       CV, store logos and screenshots
-docs/         Preview image for this page
-scripts/      Helpers used to capture screenshots and logos
-```
-
-## Run it locally
-
-```bash
-npm install
-npm run dev
-```
-
-Then open <http://localhost:3000>.
-
-## How updates go live
-
-1. Edit the files. Website text is in `lib/content.ts`, and the CV is `public/Saad-Saleem-CV.pdf`.
-2. Run these commands:
-
-   ```bash
-   git add .
-   git commit -m "Describe the change"
-   git push
-   ```
-
-3. Vercel sees the push and updates the live site by itself in about a minute.
