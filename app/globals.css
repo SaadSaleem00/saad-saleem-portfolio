@@ -821,6 +821,82 @@ html:not(.walking, .list) .switch {
   }
 }
 
+/* Phones: whole photos, and the shop controls sit next to the shop */
+@media (max-aspect-ratio: 115/100) {
+  html:not(.list) .board__main {
+    display: contents;
+  }
+
+  html:not(.list) .board__photo img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .ready .toy,
+  .ready .plain {
+    order: -2;
+    margin: 0 0 14px;
+  }
+
+  .ready .plain {
+    align-self: flex-start;
+    margin-bottom: 6px;
+  }
+}
+
+/* Small phones */
+@media (max-aspect-ratio: 115/100) and (max-height: 700px) {
+  html:not(.list) .opening .still {
+    object-position: 50% 100%;
+  }
+
+  html:not(.walking, .list) .switch {
+    display: none;
+  }
+
+  .plate,
+  .switch {
+    font-size: 0.95rem;
+  }
+}
+
+/* Phones held sideways */
+@media (min-aspect-ratio: 115/100) and (max-height: 520px) {
+  html:not(.list) .opening .still {
+    object-position: 50% 100%;
+  }
+
+  .bar {
+    gap: 10px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+
+  .wide {
+    display: none;
+  }
+
+  .narrow {
+    display: inline;
+  }
+
+  .plate,
+  .switch {
+    top: 10px;
+    font-size: 0.95rem;
+  }
+
+  html:not(.walking, .list) .switch {
+    bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+
+  .lane .board__photo img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .shop {
+    padding-top: 64px;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

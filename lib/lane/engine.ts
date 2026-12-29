@@ -292,7 +292,9 @@ export class LaneEngine {
     const to = new THREE.Vector3(side * LANE, tall ? 1.95 : 1.92, z - (tall ? 0 : 0.15));
     const d = to.clone().sub(from);
     const flat = Math.hypot(d.x, d.z);
-    const fit = Math.max((w + (tall ? 0.1 : 0.8)) / (free * aspect), 4.5 / (tall ? 0.56 : 1)) / 2;
+    // Keeps the sign clear of the buttons on small screens
+    const room = tall ? 0.56 - 58 / this.h : this.h < 520 ? 1 - 124 / this.h : 1;
+    const fit = Math.max((w + (tall ? 0.1 : 0.8)) / (free * aspect), 4.5 / room) / 2;
     return {
       x: from.x,
       y: from.y,
@@ -301,7 +303,7 @@ export class LaneEngine {
       pitch: Math.atan2(d.y, flat),
       tan: clamp(fit / flat, 0.2, 1),
       offX: board / 2,
-      offY: tall ? this.h * 0.19 : 0,
+      offY: tall ? this.h * 0.22 - 29 : 0,
     };
   }
 
@@ -438,7 +440,9 @@ export class LaneEngine {
     // Cropped like the still picture at first, then leaves room for the board
     const tan0 = Math.min(G.refH, (G.refW * this.h) / this.w) / 2 / 9;
     const k = smooth(clamp((w - 0.25) / 0.75));
-    this.lens(tan0 + (end.tan - tan0) * k, end.offX * k, end.offY * k);
+    const cut = Math.max(0, (this.w * G.refH) / G.refW - this.h) / 2;
+    const low = this.h < (tall ? 700 : 520) ? cut : 0;
+    this.lens(tan0 + (end.tan - tan0) * k, end.offX * k, low + (end.offY - low) * k);
   }
 
   private lens(tan: number, offX: number, offY: number) {
