@@ -440,9 +440,7 @@ export class LaneEngine {
     // Cropped like the still picture at first, then leaves room for the board
     const tan0 = Math.min(G.refH, (G.refW * this.h) / this.w) / 2 / 9;
     const k = smooth(clamp((w - 0.25) / 0.75));
-    const cut = Math.max(0, (this.w * G.refH) / G.refW - this.h) / 2;
-    const low = this.h < (tall ? 700 : 520) ? cut : 0;
-    this.lens(tan0 + (end.tan - tan0) * k, end.offX * k, low + (end.offY - low) * k);
+    this.lens(tan0 + (end.tan - tan0) * k, end.offX * k, end.offY * k);
   }
 
   private lens(tan: number, offX: number, offY: number) {

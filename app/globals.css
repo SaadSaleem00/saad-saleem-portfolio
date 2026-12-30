@@ -845,10 +845,6 @@ html:not(.walking, .list) .switch {
 
 /* Small phones */
 @media (max-aspect-ratio: 115/100) and (max-height: 700px) {
-  html:not(.list) .opening .still {
-    object-position: 50% 100%;
-  }
-
   html:not(.walking, .list) .switch {
     display: none;
   }
@@ -861,10 +857,6 @@ html:not(.walking, .list) .switch {
 
 /* Phones held sideways */
 @media (min-aspect-ratio: 115/100) and (max-height: 520px) {
-  html:not(.list) .opening .still {
-    object-position: 50% 100%;
-  }
-
   .bar {
     gap: 10px;
     bottom: calc(12px + env(safe-area-inset-bottom));

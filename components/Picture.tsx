@@ -23,7 +23,7 @@ export function Still({ name, eager }: { name: string; eager?: boolean }) {
       <img
         className="still"
         src={`/lane/${name}-wide.webp`}
-        width={1760}
+        width={2640}
         height={1100}
         alt=""
         loading={eager ? "eager" : "lazy"}

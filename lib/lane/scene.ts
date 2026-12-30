@@ -5,8 +5,8 @@ import { cat, SHOPS, type Inside, type ShopDef } from "./shops";
 export type Layout = "wide" | "tall";
 
 export const GATE = {
-  wide: { w: 6.6, h: 3.7, fasciaH: 0.55, refW: 7.9, refH: 4.94, eye: 1.62, look: 1.78 },
-  tall: { w: 3, h: 4.9, fasciaH: 0.67, refW: 3.5, refH: 7, eye: 1.9, look: 2.5 },
+  wide: { w: 6.6, h: 3.7, fasciaH: 0.55, refW: 12.72, refH: 5.3, eye: 1.62, look: 1.88 },
+  tall: { w: 3, h: 4.9, fasciaH: 0.67, refW: 5.55, refH: 7.4, eye: 1.9, look: 2.5 },
 };
 export const LANE = 3.3;
 export const STALL_Z = -51;
